@@ -1,0 +1,13 @@
+{
+  "name": "suprsonic",
+  "version": "0.1.0",
+  "description": "Google search (web, News, Scholar, Shopping, Maps places and reviews), web scraping to Markdown, screenshots, research, company and email enrichment, images, voice and transcription through Suprsonic's hosted MCP server. Sign in once; calls are paid in credits, only when they succeed.",
+  "mcpServers": {
+    "suprsonic": {
+      "url": "https://suprsonic.ai/v1/mcp",
+      "type": "http",
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
