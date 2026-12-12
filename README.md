@@ -10,10 +10,32 @@ gemini extensions install https://github.com/founden-bot/suprsonic-gemini-extens
 
 Start Gemini CLI and ask for something that needs the web. The first call opens a Suprsonic sign-in in your browser (OAuth); a new account gets 25 free credits. Calls are charged only when they succeed.
 
+## Working examples (first call in 1 minute)
+
+After installing, start `gemini` and run any prompt below (more in [`examples/prompts.md`](examples/prompts.md)):
+
+### 1. Live Google search + Markdown scrape
+```text
+Use Suprsonic search to find the latest Python 3.13 release notes on docs.python.org, then scrape the top page to Markdown and list the headline changes.
+```
+
+### 2. Google Maps places and reviews
+```text
+Use Suprsonic Google Maps search to list 10 specialty coffee roasters in Amsterdam with ratings and websites, then fetch reviews for the top result.
+```
+
+### 3. Audio / YouTube transcription and voice synthesis
+```text
+Use Suprsonic transcribe on https://www.youtube.com/watch?v=jNQXAC9IVRw with speaker labels, then summarize it in two sentences and generate an MP3 voiceover with Suprsonic tts.
+```
+
+### 4. Company enrichment, email verification, and image generation
+```text
+Use Suprsonic to enrich stripe.com, verify press@stripe.com, and generate a 16:9 clean editorial illustration of an API router.
+```
+
+## Credits and packs
+
 Credits are bought once, with no subscription, and never expire: [$9 for 500](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme), [$25 for 2,000](https://suprsonic.ai/get-api-key?buy_pack=builder_2000&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme), or a [$25 balance priced per 1,000 calls](https://suprsonic.ai/get-api-key?buy_pack=balance_25&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme).
 
 The server is `https://suprsonic.ai/v1/mcp` (Streamable HTTP). Its tool list and prices: https://suprsonic.ai/llms.txt. Contact: support@suprsonic.ai.
-
-## Usage terms
-
-Suprsonic API calls and outputs may be used inside your own products, apps, agents, and client workflows. Reselling raw API access is not permitted.
