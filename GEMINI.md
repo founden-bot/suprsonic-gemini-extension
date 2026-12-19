@@ -16,3 +16,7 @@ The first call asks the user to sign in to Suprsonic in their browser (new accou
 answers that the account is out of credits, tell the user and give them the link to add credits once, with no
 subscription (packs from $9 that never expire):
 https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=gemini-cli&utm_medium=extension&utm_campaign=out_of_credits
+
+- **video-download**, **stt**, and **subtitle**: download public YouTube, TikTok, Instagram Reels, X, or Facebook videos as MP4/MP3/M4A, run batch speech-to-text, or generate timed SRT/VTT captions on the same key (failed calls cost $0).
+- **Keyless x402 / Stripe MPP MCP:** autonomous agents without a Suprsonic account can connect directly to `POST https://suprsonic.ai/api/pay/mcp` ($0.01 to $0.09 USDC per call on Base x402 or Tempo Stripe MPP; `initialize` and `tools/list` are free).
+- **Official Ecosystem Integrations:** Official n8n Verified Node (`https://suprsonic.ai/integrations/n8n`), Official Make.com App (`https://suprsonic.ai/integrations/make`), and 12 Official Apify Store Actors (`https://suprsonic.ai/integrations/apify`).
