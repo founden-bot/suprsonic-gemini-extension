@@ -1,14 +1,14 @@
 {
   "name": "suprsonic",
   "version": "0.1.2",
-  "description": "26 live tools via Suprsonic's hosted MCP server: Google SERP, News, Scholar, Shopping & Maps, anti-bot web scraping to Markdown, video download & subtitles, screenshots, research, company/email enrichment, PDF OCR, images, and voice ($9 Starter Pack or keyless x402/MPP).",
+  "description": "28 live web-data and video tools in Gemini CLI through Suprsonic's hosted MCP server: Google search (web, News, Scholar, Shopping, Maps), scraping to Markdown, screenshots, company & email enrichment, video download & frame-accurate clip cutting, TikTok/Reels/YouTube ad creative breakdowns, timestamped video watching, SRT/VTT subtitles, transcription, voice, and images. Sign in once; calls cost credits only when they succeed.",
   "mcpServers": {
     "suprsonic": {
       "url": "https://suprsonic.ai/v1/mcp",
       "type": "http",
       "timeout": 120000,
       "headers": {
-        "User-Agent": "suprsonic-gemini-extension/0.1.1"
+        "User-Agent": "suprsonic-gemini-extension/0.1.2"
       }
     }
   },
