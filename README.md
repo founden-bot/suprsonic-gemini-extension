@@ -1,6 +1,6 @@
 # Suprsonic for Gemini CLI
 
-A [Gemini CLI](https://geminicli.com) extension that connects [Suprsonic](https://suprsonic.ai/mcp?utm_source=github&utm_medium=gemini-extension&utm_campaign=readme)'s hosted MCP server (28 live tools): Google search (web, News, Scholar, Shopping, Maps places and reviews) or an AI answer with citations, web scraping to Markdown (fast, JavaScript-rendered or anti-bot), screenshots, research reports, company enrichment, work email finding and verification, phone validation, website tech stack and WHOIS, video download and frame-accurate clip cutting (YouTube, TikTok no watermark, Instagram Reels, Facebook, X), video ad creative breakdowns, timestamped video watching, SRT/VTT subtitle generation, image generation, text to speech, and transcription.
+A [Gemini CLI](https://geminicli.com) extension that connects [Suprsonic](https://suprsonic.ai/mcp?utm_source=github&utm_medium=gemini-extension&utm_campaign=readme)'s hosted MCP server (28 live tools): Google search (web, News, Scholar, Shopping, Maps places and reviews) or an AI answer with citations, web scraping to Markdown (fast, JavaScript-rendered or anti-bot), screenshots, research reports, company enrichment, work email finding and verification, website tech stack and WHOIS, video download and frame-accurate clip cutting (YouTube, TikTok no watermark, Instagram Reels, Facebook, X), video ad creative breakdowns, timestamped video watching, SRT/VTT subtitle generation, image generation, text to speech, and transcription.
 
 ## Install
 
