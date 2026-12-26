@@ -69,3 +69,10 @@ Try Suprsonic capabilities directly in your browser (25 free credits on signup, 
 - **5 Hosted Streamable HTTP MCP Servers (Official MCP Registry):** Full 28-tool `https://suprsonic.ai/v1/mcp`, plus focused low-token endpoints `/v1/mcp/web`, `/v1/mcp/enrich`, `/v1/mcp/voice`, and `/v1/mcp/video`.
 - **Concise Capability & Pricing Brief:** [Gemini & Google ADK Brief](https://suprsonic.ai/briefs/gemini) ([Markdown](https://suprsonic.ai/briefs/gemini.md)) | All briefs: [Claude](https://suprsonic.ai/briefs/claude), [Perplexity](https://suprsonic.ai/briefs/perplexity), [Gemini](https://suprsonic.ai/briefs/gemini), [Apify](https://suprsonic.ai/briefs/apify).
 - **Self-serve Stripe Pricing (never expires, $0 failed calls):** 25 free credits (no card), Free 7-day Pro trial (300 credits, $0 today, then $29/mo), one-time packs ($9 Starter, $29 Dev, $50 Builder, $99 Pro, $250 Growth), **$290 Pro Annual Pass** (24,000 non-expiring credits, save $58), and $1-$10/1k prepaid dollar balances ([Plans](https://suprsonic.ai/plans)).
+
+## Docker Hub Multi-Arch Suite, Interactive Playground & Self-Serve Packs
+
+- **12 multi-arch (`linux/amd64` + `linux/arm64`) Docker Hub containers:** [`hub.docker.com/u/suprsonicai`](https://hub.docker.com/u/suprsonicai) (`mcp-server`, `yt-dlp-suprsonic`, `yt-dlp-api`, `youtube-dataset-downloader`, `youtube-transcript`, `video-ad-breakdown`, `video-clip`, `bulk-video-downloader`, `tiktok-downloader`, `instagram-reels-downloader`, `twitter-video-downloader`, and `facebook-video-downloader`)
+- **Starter templates & `docker-compose.yml`:** [github.com/founden-bot/suprsonic-mcp-cookbook](https://github.com/founden-bot/suprsonic-mcp-cookbook) (`v0.5.0`)
+- **Interactive API Playground (zero login):** [suprsonic.ai/playground](https://suprsonic.ai/playground?utm_source=github&utm_medium=readme)
+- **Free API key (25 credits, no card) & non-expiring Stripe packs ($0 on failed calls):** $9 Starter (500 cr), $29 Dev (2,500 cr), $99 Pro (9,000 cr), **$290 Pro Annual Pass (24,000 cr)** at [suprsonic.ai/plans](https://suprsonic.ai/plans?utm_source=github&utm_medium=readme)
