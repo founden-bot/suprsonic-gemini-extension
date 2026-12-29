@@ -56,7 +56,7 @@ Use Suprsonic ad-breakdown on this TikTok ad URL to extract its 3-second hook, s
 
 ## Credits and packs
 
-Credits are bought once, with no subscription, and never expire: [$9 for 500](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme), [$25 for 2,000](https://suprsonic.ai/get-api-key?buy_pack=builder_2000&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme), or a [$25 balance priced per 1,000 calls](https://suprsonic.ai/get-api-key?buy_pack=balance_25&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme).
+Credits are bought once, with no subscription, and are valid for 12 months: [$9 for 500](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme), [$25 for 2,000](https://suprsonic.ai/get-api-key?buy_pack=builder_2000&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme), or a [$25 balance priced per 1,000 calls](https://suprsonic.ai/get-api-key?buy_pack=balance_25&utm_source=github&utm_medium=gemini-extension&utm_campaign=readme).
 
 The server is `https://suprsonic.ai/v1/mcp` (Streamable HTTP). Its tool list and prices: https://suprsonic.ai/llms.txt. Contact: support@suprsonic.ai.
 
@@ -83,14 +83,14 @@ Try Suprsonic capabilities directly in your browser (25 free credits on signup, 
 - **Zero-login Interactive API Playground:** Test live Google SERP/Maps, URL-to-Markdown scraping, company enrichment, tech stack intel, email verification, and YouTube transcripts with copyable cURL/TypeScript/Python/MCP snippets at [suprsonic.ai/playground](https://suprsonic.ai/playground) ([Markdown](https://suprsonic.ai/playground.md)).
 - **5 Hosted Streamable HTTP MCP Servers (Official MCP Registry):** Full 28-tool `https://suprsonic.ai/v1/mcp`, plus focused low-token endpoints `/v1/mcp/web`, `/v1/mcp/enrich`, `/v1/mcp/voice`, and `/v1/mcp/video`.
 - **Concise Capability & Pricing Brief:** [Gemini & Google ADK Brief](https://suprsonic.ai/briefs/gemini) ([Markdown](https://suprsonic.ai/briefs/gemini.md)) | All briefs: [Claude](https://suprsonic.ai/briefs/claude), [Perplexity](https://suprsonic.ai/briefs/perplexity), [Gemini](https://suprsonic.ai/briefs/gemini), [Apify](https://suprsonic.ai/briefs/apify).
-- **Self-serve Stripe Pricing (never expires, $0 failed calls):** 25 free credits (no card), Free 7-day Pro trial (300 credits, $0 today, then $29/mo), one-time packs ($9 Starter, $29 Dev, $50 Builder, $99 Pro, $250 Growth), **$290 Pro Annual Pass** (24,000 non-expiring credits, save $58), and $1-$10/1k prepaid dollar balances ([Plans](https://suprsonic.ai/app/subscription?plan=pro&sent_by=gemini_extension&screen_hint=signup)).
+- **Self-serve Stripe Pricing (packs valid for 12 months, $0 failed calls):** 25 free credits (no card), Free 7-day Pro trial (300 credits, $0 today, then $29/mo), one-time packs ($9 Starter, $29 Dev, $50 Builder, $99 Pro, $250 Growth), **$290 Pro Annual Pass** (24,000 credits valid for 12 months, save $58), and $1-$10/1k prepaid dollar balances ([Plans](https://suprsonic.ai/app/subscription?plan=pro&sent_by=gemini_extension&screen_hint=signup)).
 
 ## Docker Hub Multi-Arch Suite, Interactive Playground & Self-Serve Packs
 
 - **26 multi-arch (`linux/amd64` + `linux/arm64`) Docker Hub containers (including 5 Official MCP Registry OCI servers with 1-click `suprsonic_connect` device login: `docker run --rm -i suprsonicai/mcp-server`):** [`hub.docker.com/u/suprsonicai`](https://hub.docker.com/u/suprsonicai) (`mcp-server`, `yt-dlp-suprsonic`, `yt-dlp-api`, `youtube-dataset-downloader`, `youtube-transcript`, `video-ad-breakdown`, `video-clip`, `bulk-video-downloader`, `tiktok-downloader`, `instagram-reels-downloader`, `twitter-video-downloader`, and `facebook-video-downloader`)
 - **Starter templates & `docker-compose.yml`:** [github.com/founden-bot/suprsonic-mcp-cookbook](https://github.com/founden-bot/suprsonic-mcp-cookbook) (`v0.5.0`)
 - **Interactive API Playground (zero login):** [suprsonic.ai/playground](https://suprsonic.ai/playground?utm_source=github&utm_medium=readme)
-- **Free API key (25 credits, no card) & non-expiring Stripe packs ($0 on failed calls):** $9 Starter (500 cr), $29 Dev (2,500 cr), $99 Pro (9,000 cr), **$290 Pro Annual Pass (24,000 cr)** at [suprsonic.ai/plans](https://suprsonic.ai/app/subscription?plan=pro&sent_by=gemini_extension&screen_hint=signup?utm_source=github&utm_medium=readme)
+- **Free API key (25 credits, no card) & prepaid Stripe packs ($0 on failed calls):** $9 Starter (500 cr), $29 Dev (2,500 cr), $99 Pro (9,000 cr), **$290 Pro Annual Pass (24,000 cr)** at [suprsonic.ai/plans](https://suprsonic.ai/app/subscription?plan=pro&sent_by=gemini_extension&screen_hint=signup?utm_source=github&utm_medium=readme)
 
 ## 1-Click Terminal & Docker Login (25 Free Credits, No Card)
 
