@@ -8,7 +8,22 @@ A [Gemini CLI](https://geminicli.com) extension that connects [Suprsonic](https:
 gemini extensions install https://github.com/founden-bot/suprsonic-gemini-extension
 ```
 
-Start Gemini CLI and ask for something that needs the web. The first call opens a Suprsonic sign-in in your browser (OAuth); a new account gets 25 free credits. Calls are charged only when they succeed.
+## Try a public link before signing in to Suprsonic
+
+Start Gemini CLI and paste a command below. Replace the URL and question with your own. The command asks Gemini to send the public URL to Suprsonic as a free preview. The content of the page or the published captions comes back to Gemini. Keep private or signed links out of the request.
+
+```text
+/suprsonic:read https://docs.python.org/3/library/itertools.html What does pairwise return for a one-item list?
+/suprsonic:captions https://www.youtube.com/watch?v=jNQXAC9IVRw Where does the speaker mention elephants?
+```
+
+Check the source link or timestamp in the answer. The first command reads static HTML. The second reads available YouTube or TikTok captions. Neither command authorizes a paid fallback. These previews need permission to send HTTPS requests. Your usual Gemini usage still applies.
+
+For a CSV or list of links, preview the first [web page](https://suprsonic.ai/batch?workflow=web-scrape&utm_source=gemini-cli&utm_medium=readme) or [video](https://suprsonic.ai/batch?workflow=video-transcripts&utm_source=gemini-cli&utm_medium=readme) and check the estimate before running the batch.
+
+## Authenticated tools
+
+Suprsonic's hosted MCP tools use browser sign-in. New accounts get 25 free credits. Successful calls consume credits and failed calls cost zero.
 
 ## Working examples (first call in 1 minute)
 

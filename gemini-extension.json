@@ -1,14 +1,14 @@
 {
   "name": "suprsonic",
-  "version": "0.1.2",
-  "description": "28 live web-data and video tools in Gemini CLI through Suprsonic's hosted MCP server: Google search (web, News, Scholar, Shopping, Maps), scraping to Markdown, screenshots, company & email enrichment, video download & frame-accurate clip cutting, TikTok/Reels/YouTube ad creative breakdowns, timestamped video watching, SRT/VTT subtitles, transcription, voice, and images. Sign in once; calls cost credits only when they succeed.",
+  "version": "0.2.0",
+  "description": "Read a documentation page as Markdown or find timestamps in YouTube and TikTok captions with a free preview. Use Suprsonic MCP for web scraping, search, screenshots, video, enrichment and speech. Pay for successful calls.",
   "mcpServers": {
     "suprsonic": {
       "url": "https://suprsonic.ai/v1/mcp",
       "type": "http",
       "timeout": 120000,
       "headers": {
-        "User-Agent": "suprsonic-gemini-extension/0.1.2"
+        "User-Agent": "suprsonic-gemini-extension/0.2.0"
       }
     }
   },
